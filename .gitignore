@@ -1,0 +1,48 @@
+# Delphi build output
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.obj
+*.res
+*.local
+*.identcache
+*.stat
+*.tvsconfig
+*.dsk
+*.projdata
+*.map
+*.rsm
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.tmp
+
+# Delphi folders
+__history/
+__recovery/
+ModelSupport_*/
+Win32/
+Win64/
+Debug/
+Release/
+Android/
+iOSDevice64/
+OSX64/
+
+# IDE
+*.groupproj.local
+*.dproj.local
+
+# Secrets / local config
+*.env
+*.ini
+*.local.json
+config.local.*
+
+# OS
+.DS_Store
+Thumbs.db
